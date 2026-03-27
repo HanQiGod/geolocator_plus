@@ -1,6 +1,6 @@
 name: geolocator_plus_web
 description: Official web implementation of the geolocator_plus plugin.
-repository:
+repository: https://github.com/HanQiGod/geolocator_plus/tree/main/geolocator_plus_web
 version: 4.2.0
 
 flutter:

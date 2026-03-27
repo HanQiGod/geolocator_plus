@@ -1,6 +1,6 @@
 name: geolocator_plus_windows
 description: Geolocation Windows plugin for Flutter. This plugin provides the Windows implementation for the geolocator_plus.
-repository:
+repository: https://github.com/HanQiGod/geolocator_plus/tree/main/geolocator_plus_windows
 version: 0.3.0
 
 environment:

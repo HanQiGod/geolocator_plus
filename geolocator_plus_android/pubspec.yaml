@@ -1,6 +1,6 @@
 name: geolocator_plus_android
 description: Geolocation plugin for Flutter. This plugin provides the Android implementation for the geolocator_plus.
-repository:
+repository: https://github.com/HanQiGod/geolocator_plus/tree/main/geolocator_plus_android
 version: 5.1.0
 
 environment:

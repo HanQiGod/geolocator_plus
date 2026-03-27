@@ -1,6 +1,6 @@
 name: geolocator_plus
 description: Flutter 升级 3.35.7 之后，对 geolocator 插件的升级（After Flutter upgrade 3.35.7, the upgrade of geolocator plugins.）。
-repository: https://github.com/HanQiGod/geolocator_plus
+repository: https://github.com/HanQiGod/geolocator_plus/tree/main/geolocator_plus
 version: 14.1.0
 
 environment:

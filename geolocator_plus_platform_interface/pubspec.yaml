@@ -1,6 +1,6 @@
 name: geolocator_plus_platform_interface
 description: A common platform interface for the geolocator_plus plugin.
-repository:
+repository: https://github.com/HanQiGod/geolocator_plus/tree/main/geolocator_plus_platform_interface
 version: 4.3.0
 
 

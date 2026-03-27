@@ -1,7 +1,7 @@
 name: geolocator_plus_linux
 description: Geolocation Linux plugin for Flutter. This plugin provides the
   Linux implementation for the geolocator_plus.
-repository:
+repository: https://github.com/HanQiGod/geolocator_plus/tree/main/geolocator_plus_linux
 version: 0.3.0
 
 environment:

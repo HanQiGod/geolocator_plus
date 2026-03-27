@@ -1,6 +1,6 @@
 name: geolocator_plus_apple
 description: Geolocation Apple plugin for Flutter. This plugin provides the Apple implementation for the geolocator_plus.
-repository:
+repository: https://github.com/HanQiGod/geolocator_plus/tree/main/geolocator_plus_apple
 version: 2.4.0
 
 environment:
